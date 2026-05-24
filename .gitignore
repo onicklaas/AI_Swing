@@ -1,0 +1,17 @@
+# PYTHON
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VENV
+.venv/
+venv/
+ENV/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
